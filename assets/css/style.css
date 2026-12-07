@@ -431,7 +431,9 @@ p { margin: 0; max-width: 58ch; text-wrap: pretty; }
 
 .visit { padding-block: clamp(16px, 2vw, 28px) var(--space); }
 .bento-visit { grid-template-columns: minmax(0, 1fr); }
-.v-room { min-height: 280px; } .v-latte { min-height: 200px; }
+.v-room { min-height: 280px; }
+.v-room img { object-position: 50% 32%; }
+.hero-img img { object-position: 50% 40%; } .v-latte { min-height: 200px; }
 .v-addr { gap: 18px; justify-content: space-between; }
 .address { font-style: normal; display: grid; gap: 4px; color: var(--on-paper); }
 .address strong { font: 600 1.5rem/1.15 var(--display); letter-spacing: -0.02em; }

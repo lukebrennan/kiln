@@ -18,7 +18,7 @@ menu.html             Full menu (has a print stylesheet: File > Print gives a cl
 404.html              Not-found page (uses /kiln/ absolute paths for GitHub Pages)
 assets/css/style.css  All styles, including @font-face
 assets/js/main.js     Open status, scroll reveals, header and nav state
-assets/fonts/         Self-hosted Big Shoulders Display and Archivo (OFL licences alongside)
+assets/fonts/         Self-hosted Bricolage Grotesque and Archivo (OFL licences alongside)
 assets/favicon.svg    Favicon
 assets/og.png         Social share image (1200x630)
 manifest.webmanifest  Web app manifest

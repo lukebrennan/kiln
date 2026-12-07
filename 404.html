@@ -2,31 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Page not found — Kiln Coffee Roasters</title>
   <meta name="theme-color" content="#0e0d0c">
-  <!-- Absolute paths so this page works at any URL GitHub Pages serves it from. -->
+  <meta name="robots" content="noindex">
   <link rel="icon" href="/kiln/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/kiln/assets/fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="manifest" href="/kiln/manifest.webmanifest">
+  <link rel="preload" href="/kiln/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/kiln/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/kiln/assets/css/style.css?v=3">
+  <link rel="stylesheet" href="/kiln/assets/css/style.css?v=4">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/kiln/assets/js/main.js?v=4" defer></script>
 </head>
 <body>
+
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/kiln/" aria-label="Kiln Coffee Roasters, home">KILN</a>
+    <div class="nav-pill">
+      <a class="brand" href="/kiln/" aria-label="Kiln Coffee Roasters, home">Kiln</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/kiln/menu.html">Menu</a>
+        <a href="/kiln/#beans">Beans</a>
+        <a href="/kiln/#visit">Visit</a>
+      </nav>
+      <span class="status" data-status data-short data-open="false">Open daily</span>
     </div>
   </header>
 
-  <main class="lost">
+  <main class="lost" id="main">
     <div class="wrap">
       <p class="lost-code" aria-hidden="true">404</p>
       <h1>That one's not on the menu.</h1>
-      <p class="deck">The page you were after has moved or never existed. The real menu is back on the homepage.</p>
-      <p class="lost-actions">
-        <a class="btn" href="/kiln/menu.html">See the menu</a>
-        <a class="link" href="/kiln/">Back to home</a>
+      <p class="deck">The page you were after has moved or never existed.</p>
+      <p class="actions">
+        <a class="btn" href="/kiln/menu.html">See the menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="/kiln/">Back to home</a>
       </p>
     </div>
   </main>

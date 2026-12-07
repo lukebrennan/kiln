@@ -52,7 +52,7 @@
   /* ---------- Photos fade in once they have loaded ---------- */
 
   document.documentElement.classList.add("fade");
-  document.querySelectorAll(".framed img").forEach((img) => {
+  document.querySelectorAll(".media img").forEach((img) => {
     const show = () => img.classList.add("loaded");
     if (img.complete && img.naturalWidth) show();
     else img.addEventListener("load", show, { once: true });

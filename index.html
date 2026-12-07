@@ -21,9 +21,9 @@
   <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" imagesrcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=75 1400w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=75 2000w" imagesizes="100vw">
-  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
   <script>document.documentElement.classList.add("js")</script>
-  <script src="assets/js/main.js?v=5" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -43,13 +43,15 @@
   <main id="main">
 
     <section class="hero" id="top">
-      <div class="wrap">
-        <div class="hero-head">
+      <div class="hero-frame">
+        <div class="media hero-img"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=75" srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=75 1400w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=75 2000w" sizes="100vw" width="2000" height="1000" fetchpriority="high" decoding="async" alt="Three coffees held together over a cafe table"></div>
+        <div class="hero-body">
           <div>
             <h1>Kiln</h1>
             <p class="tagline">Roastery &amp; bakery · Merchant Lane, Liverpool</p>
           </div>
           <div class="hero-side">
+            <span class="chip" data-status data-open="false">Open daily</span>
             <p class="deck">We roast our own beans in the front window and bake fresh every morning.</p>
             <div class="actions">
               <a class="btn" href="menu.html">See the menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
@@ -57,40 +59,35 @@
             </div>
           </div>
         </div>
-
-        <figure class="media hero-media">
-          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=75" srcset="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=75 1400w, https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=75 2000w" sizes="100vw" width="2000" height="1000" fetchpriority="high" decoding="async" alt="Three coffees held together over a cafe table">
-          <figcaption class="chip" data-status data-open="false">Open daily</figcaption>
-        </figure>
-
-        <dl class="facts">
-          <div class="fact"><dt>Where</dt><dd>Merchant Lane, Liverpool L1</dd></div>
-          <div class="fact"><dt>Roasting</dt><dd>Small batches, six mornings a week</dd></div>
-          <div class="fact"><dt>Walk in</dt><dd>No booking. Dogs welcome.</dd></div>
-        </dl>
       </div>
     </section>
 
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Roasted weekly</span><i></i><span>Baked daily</span><i></i><span>Sourced direct</span><i></i><span>Oat milk is free</span><i></i><span>Dogs welcome</span><i></i><span>No booking needed</span><i></i><span>Roasted weekly</span><i></i><span>Baked daily</span><i></i><span>Sourced direct</span><i></i><span>Oat milk is free</span><i></i><span>Dogs welcome</span><i></i><span>No booking needed</span><i></i></div></div>
+
     <section class="why" aria-labelledby="why-h">
-      <div class="wrap">
-        <h2 class="statement reveal" id="why-h">What you drink and eat here was made <em>hours ago</em>, not days.</h2>
-        <ul class="trio">
-          <li class="reveal">
-            <div class="media"><img src="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=300&q=75 300w, https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=900&q=75 900w" sizes="(min-width: 800px) 30vw, 112px" width="900" height="1125" loading="lazy" decoding="async" alt="Freshly roasted beans turning in the cooling tray"></div>
-            <h3>Roasted weekly</h3>
-            <p>Small batches in the front window, so the beans on the shelf are days old, not weeks.</p>
-          </li>
-          <li class="reveal" style="--d:120ms">
-            <div class="media"><img src="https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=300&q=75 300w, https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=900&q=75 900w" sizes="(min-width: 800px) 30vw, 112px" width="900" height="1125" loading="lazy" decoding="async" alt="A tray of buns just out of the oven"></div>
-            <h3>Baked daily</h3>
-            <p>Laminated and proved overnight, out of the oven by seven.</p>
-          </li>
-          <li class="reveal" style="--d:240ms">
-            <div class="media"><img src="https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=300&q=75 300w, https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=900&q=75 900w" sizes="(min-width: 800px) 30vw, 112px" width="900" height="1125" loading="lazy" decoding="async" alt="Milk being poured into a flat white"></div>
-            <h3>Sourced direct</h3>
-            <p>Single-origin lots from producers we can name, listed on every bag.</p>
-          </li>
-        </ul>
+      <div class="wrap bento bento-why">
+        <div class="tile tile-ink t-s reveal">
+          <h2 class="statement" id="why-h">What you drink and eat here was made <em>hours ago</em>, not days.</h2>
+        </div>
+        <figure class="tile media tile-photo t-r reveal" style="--d:80ms">
+          <img src="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=1000&q=75" srcset="https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=400&q=75 400w, https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1773118360501-00f979fd9322?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(min-width: 800px) 24vw, 92vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Freshly roasted beans turning in the cooling tray">
+          <figcaption class="cap"><strong>Roasted weekly</strong><span>Small batches in the front window, so the beans on the shelf are days old, not weeks.</span></figcaption>
+        </figure>
+        <figure class="tile media tile-photo t-b reveal" style="--d:160ms">
+          <img src="https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=1000&q=75" srcset="https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=400&q=75 400w, https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1645995575875-ea6511c9d127?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(min-width: 800px) 24vw, 46vw" width="1000" height="1000" loading="lazy" decoding="async" alt="A stack of buns just out of the oven">
+          <figcaption class="cap"><strong>Baked daily</strong><span>Proved overnight, out of the oven by seven.</span></figcaption>
+        </figure>
+        <div class="tile tile-orange t-o reveal" style="--d:80ms">
+          <h3>Sourced direct</h3>
+          <p>Single-origin lots from producers we can name, listed on every bag.</p>
+        </div>
+        <div class="tile media tile-photo t-p reveal" style="--d:160ms">
+          <img src="https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=1000&q=75" srcset="https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=400&q=75 400w, https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=1000&q=75 1000w" sizes="(min-width: 800px) 24vw, 46vw" width="1000" height="1000" loading="lazy" decoding="async" alt="Milk being poured into a flat white">
+        </div>
+        <div class="tile tile-paper t-w reveal" style="--d:240ms">
+          <h3>Walk in</h3>
+          <p>No booking. Dogs welcome.</p>
+        </div>
       </div>
     </section>
 
@@ -100,30 +97,18 @@
           <h2 id="counter-h">From the counter</h2>
           <p>A few favourites. Oat milk is free.</p>
           <a class="btn" href="menu.html">Full menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <div class="media"><img src="https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=1200&q=75" srcset="https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(min-width: 980px) 36vw, 90vw" width="1200" height="800" loading="lazy" decoding="async" alt="The bakery counter stacked with the morning bake"></div>
         </div>
-        <div class="counter-main reveal" style="--d:120ms">
-          <div class="menu-cols">
-          <div class="menu-group">
-            <h3 class="group-title">Coffee</h3>
-            <ul class="menu-list">
-              <li class="item"><span class="name">Flat White</span><span class="price">£3.60</span></li>
-              <li class="item"><span class="name">Batch Filter</span><span class="price">£3.20</span></li>
-              <li class="item"><span class="name">Cold Brew</span><span class="price">£4.00</span></li>
-              <li class="item"><span class="name">Matcha Latte</span><span class="price">£4.40</span></li>
-            </ul>
-          </div>
-          <div class="menu-group">
-            <h3 class="group-title">Bakery</h3>
-            <ul class="menu-list">
-              <li class="item"><span class="name">Cardamom Bun</span><span class="price">£3.90</span></li>
-              <li class="item"><span class="name">Pistachio Croissant</span><span class="price">£4.20</span></li>
-              <li class="item"><span class="name">Cheese Toastie</span><span class="price">£7.50</span></li>
-              <li class="item"><span class="name">Sourdough Loaf</span><span class="price">£5.00</span></li>
-            </ul>
-          </div>
-          </div>
-          <div class="media"><img src="https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=1000&q=75 1000w, https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width: 980px) 50vw, 90vw" width="1400" height="600" loading="lazy" decoding="async" alt="The bakery counter stacked with the morning bake"></div>
-        </div>
+        <ul class="menu-big reveal" style="--d:120ms">
+            <li class="item"><span class="name">Flat White</span><span class="kind">Coffee</span><span class="price">£3.60</span></li>
+            <li class="item"><span class="name">Batch Filter</span><span class="kind">Coffee</span><span class="price">£3.20</span></li>
+            <li class="item"><span class="name">Cold Brew</span><span class="kind">Coffee</span><span class="price">£4.00</span></li>
+            <li class="item"><span class="name">Matcha Latte</span><span class="kind">Coffee</span><span class="price">£4.40</span></li>
+            <li class="item"><span class="name">Cardamom Bun</span><span class="kind">Bakery</span><span class="price">£3.90</span></li>
+            <li class="item"><span class="name">Pistachio Croissant</span><span class="kind">Bakery</span><span class="price">£4.20</span></li>
+            <li class="item"><span class="name">Cheese Toastie</span><span class="kind">Bakery</span><span class="price">£7.50</span></li>
+            <li class="item"><span class="name">Sourdough Loaf</span><span class="kind">Bakery</span><span class="price">£5.00</span></li>
+        </ul>
       </div>
     </section>
 
@@ -158,23 +143,26 @@
     </section>
 
     <section class="visit" id="visit" aria-labelledby="visit-h">
-      <div class="wrap visit-grid">
-        <div class="visit-info reveal">
+      <div class="wrap bento bento-visit">
+        <div class="tile media tile-photo v-room reveal"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=75 1000w, https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width: 900px) 54vw, 92vw" width="1400" height="1050" loading="lazy" decoding="async" alt="Inside the cafe: tables, plants and a long counter"></div>
+        <div class="tile tile-paper v-addr reveal" style="--d:80ms">
           <h2 id="visit-h">Visit</h2>
           <address class="address">
             <strong>Kiln Coffee Roasters</strong>
             <span>Merchant Lane, Liverpool L1</span>
             <span>No booking needed. Dogs welcome.</span>
           </address>
+        </div>
+        <div class="tile tile-ink v-hours reveal" style="--d:160ms">
           <dl class="hours">
             <div class="hours-row" data-days="Mon Tue Wed Thu Fri"><dt>Mon – Fri</dt><dd>07:30 – 16:30</dd></div>
             <div class="hours-row" data-days="Sat Sun"><dt>Sat – Sun</dt><dd>08:30 – 16:00</dd></div>
           </dl>
-          <p class="wholesale">Wholesale and catering: <a href="mailto:hello@kilncoffee.co.uk">hello@kilncoffee.co.uk</a></p>
         </div>
-        <div class="visit-photos reveal" style="--d:120ms">
-          <div class="media"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=75" srcset="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=75 1000w, https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width: 900px) 36vw, 60vw" width="1400" height="1050" loading="lazy" decoding="async" alt="Inside the cafe: tables, plants and a long counter"></div>
-          <div class="media"><img src="https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=400&q=75 400w, https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=800&q=75 800w" sizes="(min-width: 900px) 22vw, 36vw" width="800" height="1200" loading="lazy" decoding="async" alt="A flat white on the counter"></div>
+        <div class="tile media tile-photo v-latte reveal"><img src="https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=400&q=75 400w, https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1574914629385-46448b767aec?auto=format&fit=crop&w=800&q=75 800w" sizes="(min-width: 900px) 30vw, 92vw" width="800" height="600" loading="lazy" decoding="async" alt="A flat white on the counter"></div>
+        <div class="tile tile-orange v-whole reveal" style="--d:80ms">
+          <p>Wholesale and catering</p>
+          <a class="mail" href="mailto:hello@kilncoffee.co.uk">hello@kilncoffee.co.uk</a>
         </div>
       </div>
     </section>
